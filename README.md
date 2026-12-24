@@ -1,6 +1,6 @@
 
 ### 
-💫About Me<br>🔭 I'm currently working on Full-Stack Development Projects<br><br>🌱 I'm currently learning Java, Python, Data Structures & Algorithms<br><br>💬 Ask me about Java, Python, SQL, Web Development<br><br>⚡Fun fact: I love turning creative ideas into real-world software solutions!
+💫About Me<br><br>🔭 I'm currently working on Full-Stack Development Projects<br><br>🌱 I'm currently learning Java, Python, Data Structures & Algorithms<br><br>💬 Ask me about Java, Python, SQL, Web Development<br><br>⚡Fun fact: I love turning creative ideas into real-world software solutions!
 
 
 ### 🌐 Socials:
